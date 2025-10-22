@@ -1,0 +1,67 @@
+/* Estilos para el encabezado */
+.hero {
+    background-image: url(https://d226j30kfvtaz7.cloudfront.net/img/article/ventajas-informatica-empresas.webp); /* Reemplaza con tu imagen */
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;}
+.encabezado {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Estilos para los filtros */
+.filtros {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.filtros select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Estilos para los resultados */
+.resultados {
+    padding: 20px;
+}
+
+.oferta {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.oferta button {
+     background-color: #4CAF50; /* Verde */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Estilos para la paginación */
+.paginacion {
+    text-align: center;
+    padding: 20px;
+}
+
+.paginacion a {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 0 5px;
+    border: 1px solid #ccc;
+    text-decoration: none;
+    color: #333;
+    border-radius: 5px;
+}

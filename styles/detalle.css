@@ -1,0 +1,49 @@
+/* Estilos para el encabezado */
+.hero {
+    background-image: url(https://d226j30kfvtaz7.cloudfront.net/img/article/ventajas-informatica-empresas.webp); /* Reemplaza con tu imagen */
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;}
+.encabezado {background-color: aqua;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #ccc;
+}
+
+.encabezado h2 {background-color: blue;
+    margin-bottom: 10px;
+}
+
+.encabezado button {
+     background-color: #4CAF50; /* Verde */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Estilos para las secciones */
+.descripcion,
+.responsabilidades,
+.requisitos,
+.acerca-de-la-empresa {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.responsabilidades ul,
+.requisitos ul {
+    list-style: disc;
+    margin-left: 20px;
+}
